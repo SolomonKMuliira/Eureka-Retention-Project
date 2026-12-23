@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+requests
+scipy
+scikit-learn
+statsmodels
+pymannkendall
+ucimlrepo
+jupyterlab
