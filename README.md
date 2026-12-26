@@ -130,6 +130,10 @@ Results can shift slightly when the federal files are updated. The outputs saved
 2. Compare retention at Eureka for athletes, commuters, Pell recipients and first-generation students, using group totals only.
 3. Retrain and test the early-warning model on past, de-identified Eureka students, with the college's approval.
 
+## AI assistance
+
+I directed this project, interpreted the results and developed the peer-mentoring recommendation. I used Claude, an AI assistant, to help write and debug the code, research other colleges and draft this README.
+
 ## Data sources
 
 - [College Scorecard](https://collegescorecard.ed.gov/data/), US Department of Education
